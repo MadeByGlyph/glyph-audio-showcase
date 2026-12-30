@@ -16,3 +16,9 @@ The local runtime uses [Python](https://www.python.org/), [PyTorch](https://pyto
 Glyph Audio associates two local speaker embeddings with each saved name. Qwen3-TTS uses one for new speech. OpenVoice V2 uses the other to change an existing recording. The screenshots use synthetic Windows speech and a generated test picture.
 
 Use voice references with speaker permission. Check the rights for the underlying media and identify generated or converted voices when sharing the result.
+
+## Voice directions
+
+Glyph Audio matches English descriptions to delivery presets with [all-MiniLM-L6-v2](https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2) from Sentence Transformers, based on [MiniLM from Microsoft Research](https://github.com/microsoft/unilm/tree/master/minilm). The [Apache 2.0 license](https://www.apache.org/licenses/LICENSE-2.0) covers the model and [Hugging Face Tokenizers](https://github.com/huggingface/tokenizers). ONNX Runtime performs local inference. Glyph Audio combines the result with explicit instructions such as softer or slower.
+
+[Rubber Band](https://breakfastquay.com/rubberband/) by Chris Cannam and Particular Programs Ltd. adjusts pitch and tempo through [FFmpeg](https://ffmpeg.org/ffmpeg-filters.html#rubberband). FFmpeg also shapes brightness and dynamics. Glyph Audio changes the rendered voice before it reaches the mix. These controls approximate one vocal delivery at a time.

@@ -12,6 +12,16 @@ In **Voice clone**, choose 3–30 seconds with one clear voice. Give the profile
 
 For a new line of dialogue, select the name and type a script. For an existing performance, choose **Voice conversion** and load a recording. Conversion follows the timing of the original performance.
 
+## Direct the next take
+
+Glyph Audio keeps the performance direction separate from the spoken line. Select a voice and enter the dialogue. Under **Output → How should it sound?**, choose **Happy**, **Sad** or **Excited**, or describe a delivery in English. **Natural** clears the direction for this take.
+
+![Glyph Audio reading a request for a happy, slightly slower and softer take under Output](images/delivery.png)
+
+Try **“Like I just won a race, but a little slower.”** The local interpreter picks Excited and reduces the speed by 7%. The summary below the box shows the interpretation before rendering. Change it for another take with the same saved voice.
+
+Voice conversion keeps the timing of the original recording and applies the tone to the voice before mixing it with the background. Each direction covers one take. If the mood changes halfway through a scene, generate the two lines separately.
+
 ## Listen to the voice and the mix
 
 With background audio enabled, Glyph Audio exports the converted mix and an isolated voice. In this four-second synthetic test, the pause near the end lines up across both waveforms.
